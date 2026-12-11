@@ -84,7 +84,7 @@ const checks = {
 };
 // Vendor repositories, RPM Fusion and the AUR: not in the distributions' own catalogs. The
 // names still identify the app when it was installed from there.
-const thirdParty = new Set(["google-chrome-stable", "brave-browser", "code", "microsoft-edge-stable", "1password", "docker-ce", "signal-desktop", "teamviewer", "spotify-client", "vivaldi-stable", "sublime-text", "opera-stable", "discord", "steam", "telegram-desktop", "rustdesk", "visual-studio-code-bin", "balena-etcher", "tabby-terminal", "proton-vpn-gtk-app", "chatgpt", "net.thunderbird.Thunderbird"]);
+const thirdParty = new Set(["google-chrome-stable", "brave-browser", "code", "microsoft-edge-stable", "1password", "docker-ce", "signal-desktop", "teamviewer", "spotify-client", "vivaldi-stable", "sublime-text", "opera-stable", "discord", "steam", "telegram-desktop", "rustdesk", "visual-studio-code-bin", "balena-etcher", "tabby-terminal", "proton-vpn-gtk-app", "chatgpt", "net.thunderbird.Thunderbird", "simple-vault", "simple-vault-bin"]);
 
 let failures = 0, notes = 0, checked = 0;
 for (const e of reg.apps) {

@@ -289,6 +289,11 @@
     { "id": "ultimaker-cura", "name": "UltiMaker Cura", "github": "Ultimaker/Cura",
       "packages": {"flatpak": ["com.ultimaker.cura"], "winget": ["Ultimaker.Cura"], "brew_cask": ["ultimaker-cura"], "arp": ["UltiMaker Cura"], "app_bundle": ["nl.ultimaker.cura"]} },
     { "id": "chatgpt", "name": "ChatGPT",
-      "packages": {"rpm": ["chatgpt"], "winget": ["OpenAI.ChatGPT"], "brew_cask": ["chatgpt"]} }
+      "packages": {"rpm": ["chatgpt"], "winget": ["OpenAI.ChatGPT"], "brew_cask": ["chatgpt"]} },
+    { "id": "simple-vault", "name": "Simple Vault", "github": "fleetwoodjohnr/simple-vault", "home_paths": true,
+      "packages": {"rpm": ["simple-vault"], "dpkg": ["simple-vault"], "pacman": ["simple-vault-bin"], "arp": ["Simple Vault"], "app_bundle": ["dev.simplevault.desktop"]},
+      "linux": {"config": ["~/.config/simple-vault"], "data": ["~/.local/share/simple-vault"]},
+      "windows": {"data": ["~/AppData/Roaming/simple-vault"]},
+      "macos": {"data": ["~/Library/Application Support/simple-vault"]} }
   ]
 }

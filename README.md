@@ -194,6 +194,13 @@ simple-setup snapshot create ... --for linuxmint          # prepare for a distri
 simple-setup distros list | show | validate | import | export | enable | disable | remove | trust | update
 ```
 
+## Troubleshooting
+
+- **Windows or macOS warns when you open it.** The builds are not signed yet; see [Install](#install).
+- **Something failed during a restore.** The summary says what and why. **Retry failed** tries again, and
+  **Export report** saves the details.
+- **An app only shows manual instructions.** It has no exact match on this system, so Simple Setup does not guess.
+
 ## Limits
 
 - Developed on Linux. Migrations between Linux, Windows and macOS, and to ARM, run on GitHub's

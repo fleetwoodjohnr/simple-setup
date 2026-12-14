@@ -72,18 +72,20 @@ transferring are the same seven steps; restoring is the last five.
      distribution and processor), or *not decided yet*. Then pick a drive or folder, and
      optionally a password.
 
-   ![The new computer waiting with its pairing code](docs/screenshots/receive.png)
+   ![Choosing where it is going](docs/screenshots/destination.png)
+
+   ![The new computer being offered a snapshot](docs/screenshots/receive.png)
 3. **Requirements.** What the new computer is and installs with: processor (and what it runs by
    emulation), distribution family, package managers, installer formats, C library,
    administrator rights.
+
+   ![What the new computer needs](docs/screenshots/requirements.png)
 4. **Review apps.** Every app lands in one of four groups — *ready*, *another way* (for example
    a Flatpak instead of an RPM), *needs you* (an approval or a download), *not available* — with
    the installation plan and, behind **Why?**, every option that was considered. You never need
    to know RPM from DEB: a Fedora RPM is never sent to Linux Mint; Mint gets the app from its own
    repositories, Flatpak or a verified download instead. **Install with** chooses another way
    for one app.
-
-   ![Compatibility before starting](docs/screenshots/compatibility.png)
 
 5. **Confirm**, then 6. **Create** or **Transfer**: a snapshot is built and checked; a transfer
    is built in a temporary folder, sent (speed, time left, Pause; it reconnects by itself),
@@ -98,12 +100,12 @@ installed and where each file goes. Items that need your approval (a package fro
 the distribution doesn't vouch for, a source build, a read-only system) start unticked. Nothing
 changes until you press **Start Restore**.
 
-![Restore preview](docs/screenshots/restore.png)
-
 System packages ask for the administrator password once for all apps together. The migration
 summary lists what was installed, restored, skipped and failed, with reasons and what is left for
 you; **Retry failed** tries the failures again and **Export report** saves it. Running the restore
 again skips what is already done.
+
+![Migration summary after a restore](docs/screenshots/restore.png)
 
 When a different file already exists, a restore can skip it, keep both, or **replace** it (the
 existing one is moved to `~/.simple-setup-backup/<time>/` first). **Choose contents…** on a
@@ -138,6 +140,17 @@ os-release ID), import a JSON or YAML profile, or fetch official updates. See
 | Linux | `sh launchers/restore-linux.sh` |
 
 Add `--dry-run` to see the plan first, or `--yes` to skip the questions.
+
+### Manage Backups and Settings
+
+**Manage Backups** lists the snapshots made on this computer, received from another one or
+opened from a drive; check, update or delete them there. **Update…** makes a new snapshot next
+to an old one and copies only what changed.
+
+**Settings** holds the theme, updates, the default folder for new snapshots and extra folders to
+search for source checkouts and portable apps. `Alt+1` to `Alt+6` open the sidebar's places.
+
+![Settings](docs/screenshots/settings.png)
 
 ### Keeping Simple Setup up to date
 

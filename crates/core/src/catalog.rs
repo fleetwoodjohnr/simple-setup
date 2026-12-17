@@ -1072,6 +1072,9 @@ mod tests {
             "github-simple-setup.json" => {
                 include_str!("../tests/fixtures/catalog/github-simple-setup.json")
             }
+            "github-simple-vault.json" => {
+                include_str!("../tests/fixtures/catalog/github-simple-vault.json")
+            }
             "github-rustdesk.json" => {
                 include_str!("../tests/fixtures/catalog/github-rustdesk.json")
             }
@@ -1371,6 +1374,47 @@ mod tests {
             "App-win32-x64.zip"
         );
         assert!(asset_name(&rel, Windows, I686).is_err());
+    }
+
+    /// Simple Vault's release also holds Simple Vault Reader, a command-line build, a browser
+    /// extension and a Flatpak: the app itself is the file chosen, whatever the system.
+    #[test]
+    fn simple_vault_release_gives_the_app_not_its_companions() {
+        use Arch::*;
+        use OsFamily::*;
+        let rel: Release = serde_json::from_str(&fixture("github-simple-vault.json")).unwrap();
+        let p = |os, arch| Platform { os, arch };
+        let pick = |w: &Want| pick_asset(&rel, w).map(|p| p.name).unwrap();
+        let deb = Want {
+            deb: true,
+            ..Want::plain(p(Linux, X86_64))
+        };
+        assert_eq!(pick(&deb), "Simple-Vault_1.0.0_linux-x86_64.deb");
+        let rpm = Want {
+            rpm: true,
+            ..Want::plain(p(Linux, Aarch64))
+        };
+        assert_eq!(pick(&rpm), "Simple-Vault_1.0.0_linux-aarch64.rpm");
+        assert_eq!(
+            pick(&Want::plain(p(Linux, X86_64))),
+            "Simple-Vault_1.0.0_linux-x86_64.AppImage"
+        );
+        assert_eq!(
+            pick(&Want::plain(p(Macos, Aarch64))),
+            "Simple-Vault_1.0.0_darwin-universal.dmg"
+        );
+        assert_eq!(
+            pick(&Want::plain(p(Macos, X86_64))),
+            "Simple-Vault_1.0.0_darwin-universal.dmg"
+        );
+        assert_eq!(
+            pick(&Want::plain(p(Windows, X86_64))),
+            "Simple-Vault_1.0.0_windows-x86_64.msi"
+        );
+        assert_eq!(
+            pick(&Want::plain(p(Windows, Aarch64))),
+            "Simple-Vault_1.0.0_windows-aarch64-setup.exe"
+        );
     }
 
     /// The spec's migrations, on real releases of the Simple Suite (fixtures saved from

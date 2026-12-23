@@ -294,6 +294,11 @@
       "packages": {"rpm": ["simple-vault"], "dpkg": ["simple-vault"], "pacman": ["simple-vault-bin"], "arp": ["Simple Vault"], "app_bundle": ["dev.simplevault.desktop"]},
       "linux": {"config": ["~/.config/simple-vault"], "data": ["~/.local/share/simple-vault"]},
       "windows": {"data": ["~/AppData/Roaming/simple-vault"]},
-      "macos": {"data": ["~/Library/Application Support/simple-vault"]} }
+      "macos": {"data": ["~/Library/Application Support/simple-vault"]} },
+    { "id": "simple-mail", "name": "Simple Mail", "github": "fleetwoodjohnr/simple-mail",
+      "packages": {"rpm": ["simple-mail"], "dpkg": ["simple-mail"], "pacman": ["simple-mail-bin"], "arp": ["Simple Mail"], "app_bundle": ["dev.simplemail.desktop"]},
+      "linux": {"data": ["~/.local/share/simple-mail"]},
+      "windows": {"data": ["~/AppData/Roaming/simple-mail"]},
+      "macos": {"data": ["~/Library/Application Support/simple-mail"]} }
   ]
 }

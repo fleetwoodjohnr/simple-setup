@@ -23,6 +23,20 @@ const SECRETS: &[(&str, &str)] = &[
     ("**/Cookies-journal", "Browser cookies"),
     ("**/cookies.sqlite*", "Browser cookies"),
     ("**/Web Data*", "Browser autofill data"),
+    // The database opens only with its key, which is in the keyring or beside it with the account
+    // passwords: a copy of one without the other stops the app from starting.
+    (
+        "**/.local/share/simple-mail/**",
+        "Simple Mail's mail and passwords",
+    ),
+    (
+        "**/AppData/Roaming/simple-mail/**",
+        "Simple Mail's mail and passwords",
+    ),
+    (
+        "**/Library/Application Support/simple-mail/**",
+        "Simple Mail's mail and passwords",
+    ),
     ("**/.netrc", "Network credentials"),
     ("**/.git-credentials", "Git credentials"),
     ("**/.aws/credentials", "Cloud credentials"),
@@ -136,6 +150,19 @@ mod tests {
 
     #[test]
     fn classifies_secrets_and_transient() {
+        for data in [
+            "/home/me/.local/share/simple-mail/mail.db",
+            "/home/me/AppData/Roaming/simple-mail/secrets.json",
+            "/Users/me/Library/Application Support/simple-mail/mail.db",
+        ] {
+            assert!(
+                matches!(classify(Path::new(data)), Some(Flag::Secret(_))),
+                "{data}"
+            );
+        }
+        // A source folder that happens to share the name is an ordinary folder.
+        assert!(classify(Path::new("/home/me/project/simple-mail/src/main.rs")).is_none());
+
         let s = |p: &str| classify(Path::new(p));
         assert_eq!(
             s("/home/u/.ssh/id_ed25519"),

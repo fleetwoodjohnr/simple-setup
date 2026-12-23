@@ -1,0 +1,199 @@
+{
+  "tag_name": "v0.1.0",
+  "draft": false,
+  "prerelease": false,
+  "assets": [
+    {
+      "name": "latest.json",
+      "size": 11028,
+      "digest": "sha256:26a1da24990e20895f23bba12b81a4139501a8a95262838ae6ced7f5636d13b2",
+      "browser_download_url": "https://github.com/fleetwoodjohnr/simple-mail/releases/download/v0.1.0/latest.json"
+    },
+    {
+      "name": "PKGBUILD",
+      "size": 1187,
+      "digest": "sha256:fa1b5dd84b998e94d5010197dacd584f2dc6af5972f92fbb419f8e38d77f57e5",
+      "browser_download_url": "https://github.com/fleetwoodjohnr/simple-mail/releases/download/v0.1.0/PKGBUILD"
+    },
+    {
+      "name": "release-meta.json",
+      "size": 1994,
+      "digest": "sha256:d3226afd627a96f496a2745c6a107603990f30840c686ae743f35b09c332ca02",
+      "browser_download_url": "https://github.com/fleetwoodjohnr/simple-mail/releases/download/v0.1.0/release-meta.json"
+    },
+    {
+      "name": "release-meta.json.sig",
+      "size": 404,
+      "digest": "sha256:52b69a82ecdd7a54a960e22abf73ce8a84233b93cb63e2992d3e05706efe5a30",
+      "browser_download_url": "https://github.com/fleetwoodjohnr/simple-mail/releases/download/v0.1.0/release-meta.json.sig"
+    },
+    {
+      "name": "sbom-cargo-simple-mail-core.cdx.json",
+      "size": 307920,
+      "digest": "sha256:873fd2fdae27fbc5de6dba731b58f2084ed3ca3d104866ba7dafb9e92c5c53fc",
+      "browser_download_url": "https://github.com/fleetwoodjohnr/simple-mail/releases/download/v0.1.0/sbom-cargo-simple-mail-core.cdx.json"
+    },
+    {
+      "name": "sbom-cargo-simple-mail.cdx.json",
+      "size": 549430,
+      "digest": "sha256:184ba3f76c423cbea2ed33e8dbbcfdb49f8578d941d2735141031002b2e75567",
+      "browser_download_url": "https://github.com/fleetwoodjohnr/simple-mail/releases/download/v0.1.0/sbom-cargo-simple-mail.cdx.json"
+    },
+    {
+      "name": "sbom-npm.cdx.json",
+      "size": 113292,
+      "digest": "sha256:a7f770a671cd736a8d1b26aeea461d123a21feeefc644849fe0e336ece57555f",
+      "browser_download_url": "https://github.com/fleetwoodjohnr/simple-mail/releases/download/v0.1.0/sbom-npm.cdx.json"
+    },
+    {
+      "name": "SHA256SUMS",
+      "size": 1720,
+      "digest": "sha256:364959ab5755e09844b2e81a326c9018d248705cd589e8a67d04c0a2e067343b",
+      "browser_download_url": "https://github.com/fleetwoodjohnr/simple-mail/releases/download/v0.1.0/SHA256SUMS"
+    },
+    {
+      "name": "SHA256SUMS.minisig",
+      "size": 295,
+      "digest": "sha256:4ed78577dd621815ceec041de92669e45656153338adb6514e76e09251b94071",
+      "browser_download_url": "https://github.com/fleetwoodjohnr/simple-mail/releases/download/v0.1.0/SHA256SUMS.minisig"
+    },
+    {
+      "name": "simple-mail-bin-0.1.0-1-x86_64.pkg.tar.zst",
+      "size": 11740566,
+      "digest": "sha256:33830c9d65b858c139525d0d3395eab787405253de007cacae03cde91edb0f41",
+      "browser_download_url": "https://github.com/fleetwoodjohnr/simple-mail/releases/download/v0.1.0/simple-mail-bin-0.1.0-1-x86_64.pkg.tar.zst"
+    },
+    {
+      "name": "Simple-Mail_0.1.0_darwin-universal.app.tar.gz",
+      "size": 20837825,
+      "digest": "sha256:0da7f97f62868299c8ef334e7f690193e1bfa29b857477b88587933dbb0c79eb",
+      "browser_download_url": "https://github.com/fleetwoodjohnr/simple-mail/releases/download/v0.1.0/Simple-Mail_0.1.0_darwin-universal.app.tar.gz"
+    },
+    {
+      "name": "Simple-Mail_0.1.0_darwin-universal.app.tar.gz.sig",
+      "size": 460,
+      "digest": "sha256:21e90e7a8ba0eac1bf6a8f3491f14e4fc6f571123843e5c7b6a3b5b2aa2a5e18",
+      "browser_download_url": "https://github.com/fleetwoodjohnr/simple-mail/releases/download/v0.1.0/Simple-Mail_0.1.0_darwin-universal.app.tar.gz.sig"
+    },
+    {
+      "name": "Simple-Mail_0.1.0_darwin-universal.dmg",
+      "size": 20842747,
+      "digest": "sha256:319cb477b4712819ae2605427234f30edcc392f9ac56b9de98cb06a555e238c1",
+      "browser_download_url": "https://github.com/fleetwoodjohnr/simple-mail/releases/download/v0.1.0/Simple-Mail_0.1.0_darwin-universal.dmg"
+    },
+    {
+      "name": "Simple-Mail_0.1.0_linux-aarch64.AppImage",
+      "size": 88300040,
+      "digest": "sha256:b7f5ac5109bd6a53287ea61c5cb863c215aa5ce665d6ddb684432f3a3aee659f",
+      "browser_download_url": "https://github.com/fleetwoodjohnr/simple-mail/releases/download/v0.1.0/Simple-Mail_0.1.0_linux-aarch64.AppImage"
+    },
+    {
+      "name": "Simple-Mail_0.1.0_linux-aarch64.AppImage.sig",
+      "size": 452,
+      "digest": "sha256:8fa5eeddf18db2a33beddfa6270737776df07cba0879b682b370d32f2c105397",
+      "browser_download_url": "https://github.com/fleetwoodjohnr/simple-mail/releases/download/v0.1.0/Simple-Mail_0.1.0_linux-aarch64.AppImage.sig"
+    },
+    {
+      "name": "Simple-Mail_0.1.0_linux-aarch64.deb",
+      "size": 12784492,
+      "digest": "sha256:77803cf00530a4744060636c032ea01a02224f70b73a987cef99c05c1fb5f11e",
+      "browser_download_url": "https://github.com/fleetwoodjohnr/simple-mail/releases/download/v0.1.0/Simple-Mail_0.1.0_linux-aarch64.deb"
+    },
+    {
+      "name": "Simple-Mail_0.1.0_linux-aarch64.deb.sig",
+      "size": 448,
+      "digest": "sha256:1a87cd3676e1c54b1191cb1c87a199aeb62864992a579dc83c1d4b4f86dd6d98",
+      "browser_download_url": "https://github.com/fleetwoodjohnr/simple-mail/releases/download/v0.1.0/Simple-Mail_0.1.0_linux-aarch64.deb.sig"
+    },
+    {
+      "name": "Simple-Mail_0.1.0_linux-aarch64.rpm",
+      "size": 12786989,
+      "digest": "sha256:664c2cf7de8e800157f8723e0f32b64be97f86dd74c7e690d0bbf4f1d52d0ae9",
+      "browser_download_url": "https://github.com/fleetwoodjohnr/simple-mail/releases/download/v0.1.0/Simple-Mail_0.1.0_linux-aarch64.rpm"
+    },
+    {
+      "name": "Simple-Mail_0.1.0_linux-aarch64.rpm.sig",
+      "size": 448,
+      "digest": "sha256:dbb5fc3e40ef99e8c2418d4fc03f80ba71e29efe6cff49a58dbc2510a59ae4f6",
+      "browser_download_url": "https://github.com/fleetwoodjohnr/simple-mail/releases/download/v0.1.0/Simple-Mail_0.1.0_linux-aarch64.rpm.sig"
+    },
+    {
+      "name": "Simple-Mail_0.1.0_linux-x86_64.AppImage",
+      "size": 90282488,
+      "digest": "sha256:afaa63f8efc19fbc6363d9e25769e14d370cae40a287a0b04992c2174887089f",
+      "browser_download_url": "https://github.com/fleetwoodjohnr/simple-mail/releases/download/v0.1.0/Simple-Mail_0.1.0_linux-x86_64.AppImage"
+    },
+    {
+      "name": "Simple-Mail_0.1.0_linux-x86_64.AppImage.sig",
+      "size": 452,
+      "digest": "sha256:a84e0544e54193b7f10d1fb81ff826a1606e33f9e7340ac611ad76721361b242",
+      "browser_download_url": "https://github.com/fleetwoodjohnr/simple-mail/releases/download/v0.1.0/Simple-Mail_0.1.0_linux-x86_64.AppImage.sig"
+    },
+    {
+      "name": "Simple-Mail_0.1.0_linux-x86_64.deb",
+      "size": 12864780,
+      "digest": "sha256:97880b878e2968abefe1a14d5135a208a6a7323e58cc456b857e084f3bdfad25",
+      "browser_download_url": "https://github.com/fleetwoodjohnr/simple-mail/releases/download/v0.1.0/Simple-Mail_0.1.0_linux-x86_64.deb"
+    },
+    {
+      "name": "Simple-Mail_0.1.0_linux-x86_64.deb.sig",
+      "size": 444,
+      "digest": "sha256:df88336ebd131b6e31019ded5c70840f300c863f5fcf7439c8b18293c341427b",
+      "browser_download_url": "https://github.com/fleetwoodjohnr/simple-mail/releases/download/v0.1.0/Simple-Mail_0.1.0_linux-x86_64.deb.sig"
+    },
+    {
+      "name": "Simple-Mail_0.1.0_linux-x86_64.rpm",
+      "size": 12868509,
+      "digest": "sha256:6063a924e58d8e363291f056fcbb0823dfb9bf9768629c28e6e94ae53bbc60bd",
+      "browser_download_url": "https://github.com/fleetwoodjohnr/simple-mail/releases/download/v0.1.0/Simple-Mail_0.1.0_linux-x86_64.rpm"
+    },
+    {
+      "name": "Simple-Mail_0.1.0_linux-x86_64.rpm.sig",
+      "size": 444,
+      "digest": "sha256:f266bf82d8fe687a26cd396021a7fb9a4ec4679ed92ddbd32d2681f82d1c07a3",
+      "browser_download_url": "https://github.com/fleetwoodjohnr/simple-mail/releases/download/v0.1.0/Simple-Mail_0.1.0_linux-x86_64.rpm.sig"
+    },
+    {
+      "name": "Simple-Mail_0.1.0_windows-aarch64-setup.exe",
+      "size": 6966863,
+      "digest": "sha256:d91e0cb2cc1c6cb208dfa37c4d3e68e83724038add23659f661d9c899213fc86",
+      "browser_download_url": "https://github.com/fleetwoodjohnr/simple-mail/releases/download/v0.1.0/Simple-Mail_0.1.0_windows-aarch64-setup.exe"
+    },
+    {
+      "name": "Simple-Mail_0.1.0_windows-aarch64-setup.exe.sig",
+      "size": 456,
+      "digest": "sha256:cc5c0336dc329ce48d71e808db76c81cb94fc8fdac28abf13c123c1a506af638",
+      "browser_download_url": "https://github.com/fleetwoodjohnr/simple-mail/releases/download/v0.1.0/Simple-Mail_0.1.0_windows-aarch64-setup.exe.sig"
+    },
+    {
+      "name": "Simple-Mail_0.1.0_windows-x86_64-setup.exe",
+      "size": 7879473,
+      "digest": "sha256:b2609aa8f2c83bcf5ead1f1c0213beaf915709981b4fe0112ac52ee018396c7f",
+      "browser_download_url": "https://github.com/fleetwoodjohnr/simple-mail/releases/download/v0.1.0/Simple-Mail_0.1.0_windows-x86_64-setup.exe"
+    },
+    {
+      "name": "Simple-Mail_0.1.0_windows-x86_64-setup.exe.sig",
+      "size": 456,
+      "digest": "sha256:7f22e681fe49716ab37038d91802a8280ab978fd012f715cc71afba89dae1628",
+      "browser_download_url": "https://github.com/fleetwoodjohnr/simple-mail/releases/download/v0.1.0/Simple-Mail_0.1.0_windows-x86_64-setup.exe.sig"
+    },
+    {
+      "name": "Simple-Mail_0.1.0_windows-x86_64.msi",
+      "size": 10952704,
+      "digest": "sha256:570fb0ccf402da812589ee70c0d60983ad075ddadaf5df0207c48e34923721fd",
+      "browser_download_url": "https://github.com/fleetwoodjohnr/simple-mail/releases/download/v0.1.0/Simple-Mail_0.1.0_windows-x86_64.msi"
+    },
+    {
+      "name": "Simple-Mail_0.1.0_windows-x86_64.msi.sig",
+      "size": 448,
+      "digest": "sha256:14430eeda2d42abe3997d9cb605555be9551f323625f24e20a7c0ba08f9a3524",
+      "browser_download_url": "https://github.com/fleetwoodjohnr/simple-mail/releases/download/v0.1.0/Simple-Mail_0.1.0_windows-x86_64.msi.sig"
+    },
+    {
+      "name": "Simple-Mail_x86_64.flatpak",
+      "size": 8640576,
+      "digest": "sha256:c4320fe57a4ee69b2a22cab3e865f45aa4232ad6188849639eeb8203dd8446de",
+      "browser_download_url": "https://github.com/fleetwoodjohnr/simple-mail/releases/download/v0.1.0/Simple-Mail_x86_64.flatpak"
+    }
+  ]
+}

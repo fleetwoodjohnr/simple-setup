@@ -1072,6 +1072,9 @@ mod tests {
             "github-simple-setup.json" => {
                 include_str!("../tests/fixtures/catalog/github-simple-setup.json")
             }
+            "github-simple-mail.json" => {
+                include_str!("../tests/fixtures/catalog/github-simple-mail.json")
+            }
             "github-simple-vault.json" => {
                 include_str!("../tests/fixtures/catalog/github-simple-vault.json")
             }
@@ -1374,6 +1377,40 @@ mod tests {
             "App-win32-x64.zip"
         );
         assert!(asset_name(&rel, Windows, I686).is_err());
+    }
+
+    /// Simple Mail's release also holds Flatpak and Arch packages, update archives and signatures:
+    /// the installer for the system is the file chosen.
+    #[test]
+    fn simple_mail_release_gives_the_installer_for_the_system() {
+        use Arch::*;
+        use OsFamily::*;
+        let rel: Release = serde_json::from_str(&fixture("github-simple-mail.json")).unwrap();
+        let p = |os, arch| Platform { os, arch };
+        let pick = |w: &Want| pick_asset(&rel, w).map(|p| p.name).unwrap();
+        let deb = Want {
+            deb: true,
+            ..Want::plain(p(Linux, X86_64))
+        };
+        assert_eq!(pick(&deb), "Simple-Mail_0.1.0_linux-x86_64.deb");
+        let rpm = Want {
+            rpm: true,
+            ..Want::plain(p(Linux, Aarch64))
+        };
+        assert_eq!(pick(&rpm), "Simple-Mail_0.1.0_linux-aarch64.rpm");
+        for (os, arch, file) in [
+            (Linux, X86_64, "Simple-Mail_0.1.0_linux-x86_64.AppImage"),
+            (Macos, Aarch64, "Simple-Mail_0.1.0_darwin-universal.dmg"),
+            (Macos, X86_64, "Simple-Mail_0.1.0_darwin-universal.dmg"),
+            (Windows, X86_64, "Simple-Mail_0.1.0_windows-x86_64.msi"),
+            (
+                Windows,
+                Aarch64,
+                "Simple-Mail_0.1.0_windows-aarch64-setup.exe",
+            ),
+        ] {
+            assert_eq!(pick(&Want::plain(p(os, arch))), file);
+        }
     }
 
     /// Simple Vault's release also holds Simple Vault Reader, a command-line build, a browser

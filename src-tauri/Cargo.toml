@@ -14,7 +14,7 @@ serde_json = "1"
 [dependencies]
 simple-setup-core.workspace = true
 tauri = { version = "2", features = [] }
-tauri-plugin-dialog = "2"
+tauri-plugin-dialog = { version = "2", default-features = false, features = ["xdg-portal"] }
 # GitHub token in the system keyring (Keychain, Windows Credential Manager, Secret Service).
 keyring = "4"
 base64 = "0.22"

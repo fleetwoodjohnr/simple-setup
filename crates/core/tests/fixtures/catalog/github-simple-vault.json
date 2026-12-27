@@ -1,0 +1,331 @@
+{
+ "tag_name": "v1.0.0",
+ "draft": false,
+ "prerelease": false,
+ "assets": [
+  {
+   "name": "latest.json",
+   "size": 5993,
+   "digest": "sha256:57285a0ee1ff404b68c2484740a84b7012f91632d1b89d0c0055a3b4abea6499",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/latest.json"
+  },
+  {
+   "name": "PKGBUILD",
+   "size": 1132,
+   "digest": "sha256:0e4702b8ecd4d16dc3bac845b6b487da652d26814cc01f6b3779b6e05ecf5198",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/PKGBUILD"
+  },
+  {
+   "name": "release-meta.json",
+   "size": 5178,
+   "digest": "sha256:2f10a73cdb650f355329af4715da1af0211a554f54164fd139039a0b152d508e",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/release-meta.json"
+  },
+  {
+   "name": "release-meta.json.sig",
+   "size": 404,
+   "digest": "sha256:55917778051ed9891ca696b673fb490930994da0f04ed915aafa509b1ae4f882",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/release-meta.json.sig"
+  },
+  {
+   "name": "sbom-cargo-simple-vault-cli.cdx.json",
+   "size": 386830,
+   "digest": "sha256:5740d5a3d2658fd93051152a142c795d8f095b765332b13a1755f59eb238ef7a",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/sbom-cargo-simple-vault-cli.cdx.json"
+  },
+  {
+   "name": "sbom-cargo-simple-vault-core.cdx.json",
+   "size": 241238,
+   "digest": "sha256:167cf94c5695b5e064eb10b5802b7e7a4ab808d717c6c0ede777491d81f8b311",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/sbom-cargo-simple-vault-core.cdx.json"
+  },
+  {
+   "name": "sbom-cargo-simple-vault-crypto.cdx.json",
+   "size": 70869,
+   "digest": "sha256:31dce7dcfb0b8a5ab7d02b300d65f4585187401c1fac5603e3c058e1500565a7",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/sbom-cargo-simple-vault-crypto.cdx.json"
+  },
+  {
+   "name": "sbom-cargo-simple-vault-platform.cdx.json",
+   "size": 174742,
+   "digest": "sha256:a174ae5943b700c02ff8a2a9b36e6f8ec115cbde22d6a4493ea8d14264a2be46",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/sbom-cargo-simple-vault-platform.cdx.json"
+  },
+  {
+   "name": "sbom-cargo-simple-vault-reader.cdx.json",
+   "size": 571614,
+   "digest": "sha256:af59ba9d00427c26ff010e07c0773476b7da3c5c4ec8ae12cd5fbff7882d453f",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/sbom-cargo-simple-vault-reader.cdx.json"
+  },
+  {
+   "name": "sbom-cargo-simple-vault-remote.cdx.json",
+   "size": 265426,
+   "digest": "sha256:10792c866a166562e72c6e591115c75c3508691bbb8513b4976207e4aaaddd3d",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/sbom-cargo-simple-vault-remote.cdx.json"
+  },
+  {
+   "name": "sbom-cargo-simple-vault-shell.cdx.json",
+   "size": 476168,
+   "digest": "sha256:1009c2711aa532536f77904c703317d5f067e1a2cbab59c0b8d964af9a22c6c4",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/sbom-cargo-simple-vault-shell.cdx.json"
+  },
+  {
+   "name": "sbom-cargo-simple-vault.cdx.json",
+   "size": 686791,
+   "digest": "sha256:c30a4c3fd4829e177af82d756ae88294fdea639560c6cd383f6a7cb3fb7147e5",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/sbom-cargo-simple-vault.cdx.json"
+  },
+  {
+   "name": "sbom-npm.cdx.json",
+   "size": 116494,
+   "digest": "sha256:b0cce078a43bbb44c6eb9ba8f75f23c8ddffb74cfd44f66c3904d04077fd4429",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/sbom-npm.cdx.json"
+  },
+  {
+   "name": "SHA256SUMS",
+   "size": 4647,
+   "digest": "sha256:217df07c0b615f082a7c536a482bd16a4b46f4cb78883e3b3f7491a2ec556c02",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/SHA256SUMS"
+  },
+  {
+   "name": "SHA256SUMS.minisig",
+   "size": 295,
+   "digest": "sha256:81926a81e24b06bac40b7283ee302aa2d4cf00d4c06a78b487bb37b2b2fe2f40",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/SHA256SUMS.minisig"
+  },
+  {
+   "name": "simple-vault-bin-1.0.0-1-x86_64.pkg.tar.zst",
+   "size": 10557503,
+   "digest": "sha256:7f140871b1e697bc8e600bd26f12b48cb54c78db2fb0bd7e689a85732b11602a",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/simple-vault-bin-1.0.0-1-x86_64.pkg.tar.zst"
+  },
+  {
+   "name": "Simple-Vault-CLI_1.0.0_darwin-universal.tar.gz",
+   "size": 5334966,
+   "digest": "sha256:f44dd3e21988259c0eaed4ce942b9087ee4c6bbd614acc70d287ff4a828ae982",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/Simple-Vault-CLI_1.0.0_darwin-universal.tar.gz"
+  },
+  {
+   "name": "Simple-Vault-extension_1.0.0.zip",
+   "size": 19268,
+   "digest": "sha256:0202b4ddf6c5b1b7ce11c01b75f46968649c8c69537660b4144868f7d7671bc0",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/Simple-Vault-extension_1.0.0.zip"
+  },
+  {
+   "name": "Simple-Vault-Reader_1.0.0_darwin-universal.dmg",
+   "size": 6569811,
+   "digest": "sha256:cb96173b79277924256e9a0bf88f464b9704a6e21054866fbc4708822dc8ce13",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/Simple-Vault-Reader_1.0.0_darwin-universal.dmg"
+  },
+  {
+   "name": "Simple-Vault-Reader_1.0.0_linux-aarch64-portable.tar.gz",
+   "size": 3388617,
+   "digest": "sha256:7727df758f0f09bce0a71c2e952ac2a9cbd48a62e89b57023498ec7347c792aa",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/Simple-Vault-Reader_1.0.0_linux-aarch64-portable.tar.gz"
+  },
+  {
+   "name": "Simple-Vault-Reader_1.0.0_linux-aarch64.AppImage",
+   "size": 80149000,
+   "digest": "sha256:807bd661e376131c9637e14bba0d04013f7815f3526e14a4f847bac47fb82c49",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/Simple-Vault-Reader_1.0.0_linux-aarch64.AppImage"
+  },
+  {
+   "name": "Simple-Vault-Reader_1.0.0_linux-aarch64.deb",
+   "size": 3625550,
+   "digest": "sha256:beb31d0e84c6a21089e624af26cbb7862ca60cad3bfd193b4ca53f76e0583565",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/Simple-Vault-Reader_1.0.0_linux-aarch64.deb"
+  },
+  {
+   "name": "Simple-Vault-Reader_1.0.0_linux-aarch64.rpm",
+   "size": 3630367,
+   "digest": "sha256:447a13f346005c60b8937dba37855ee907efc25aaa1d198df70280952ee9ec4f",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/Simple-Vault-Reader_1.0.0_linux-aarch64.rpm"
+  },
+  {
+   "name": "Simple-Vault-Reader_1.0.0_linux-x86_64-portable.tar.gz",
+   "size": 3541296,
+   "digest": "sha256:a481d84f6683ff8ab8a249ad844a1bc8146fd96c0f7f37aeae32bcdff363e019",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/Simple-Vault-Reader_1.0.0_linux-x86_64-portable.tar.gz"
+  },
+  {
+   "name": "Simple-Vault-Reader_1.0.0_linux-x86_64.AppImage",
+   "size": 82160120,
+   "digest": "sha256:65acb84c032401ca7230db905d27d3f59d94e1f001c9eab772e0a718825721a7",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/Simple-Vault-Reader_1.0.0_linux-x86_64.AppImage"
+  },
+  {
+   "name": "Simple-Vault-Reader_1.0.0_linux-x86_64.deb",
+   "size": 3741800,
+   "digest": "sha256:ba24052ed81ef54a23abc587a9f955c47053ecf04b9d02da301160e252af44d8",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/Simple-Vault-Reader_1.0.0_linux-x86_64.deb"
+  },
+  {
+   "name": "Simple-Vault-Reader_1.0.0_linux-x86_64.rpm",
+   "size": 3746823,
+   "digest": "sha256:a6692c402f7d5f252d831ad3af5cf76192d73bbe215d6e521fa642290ce9ae8a",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/Simple-Vault-Reader_1.0.0_linux-x86_64.rpm"
+  },
+  {
+   "name": "Simple-Vault-Reader_1.0.0_windows-aarch64-portable.zip",
+   "size": 2699064,
+   "digest": "sha256:52adb73378401aedd4fb9a03569a3ce82e29a3f12f390cef620e3214054ec685",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/Simple-Vault-Reader_1.0.0_windows-aarch64-portable.zip"
+  },
+  {
+   "name": "Simple-Vault-Reader_1.0.0_windows-aarch64-setup.exe",
+   "size": 2313965,
+   "digest": "sha256:3214ca00851c8035ecd6e0b7599bfabff2463cec475d7efa4072403ad53dcecb",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/Simple-Vault-Reader_1.0.0_windows-aarch64-setup.exe"
+  },
+  {
+   "name": "Simple-Vault-Reader_1.0.0_windows-x86_64-portable.zip",
+   "size": 2837244,
+   "digest": "sha256:a385a37d8380a9fb3437a3e7a4e32808e7527bce77eafe7830b57246c9b63926",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/Simple-Vault-Reader_1.0.0_windows-x86_64-portable.zip"
+  },
+  {
+   "name": "Simple-Vault-Reader_1.0.0_windows-x86_64-setup.exe",
+   "size": 2507251,
+   "digest": "sha256:e8c715f4810d1b628464ef4ef10c83c7e7f9d0b0fe63fa7cf6680c8d6df19c41",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/Simple-Vault-Reader_1.0.0_windows-x86_64-setup.exe"
+  },
+  {
+   "name": "Simple-Vault-Reader_1.0.0_windows-x86_64.msi",
+   "size": 3231744,
+   "digest": "sha256:311d98145e972f317786670960007c925fc5abd35b5dd0f4b87b58374890d325",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/Simple-Vault-Reader_1.0.0_windows-x86_64.msi"
+  },
+  {
+   "name": "Simple-Vault_1.0.0_darwin-universal.app.tar.gz",
+   "size": 16949343,
+   "digest": "sha256:22171cce0dde84e6f8c76dae0723d7227e1d234106f149db68c6d158f789d921",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/Simple-Vault_1.0.0_darwin-universal.app.tar.gz"
+  },
+  {
+   "name": "Simple-Vault_1.0.0_darwin-universal.app.tar.gz.sig",
+   "size": 460,
+   "digest": "sha256:4b33f0bf72489421bb5c0ba9fa96a48ee9ba452cf9f15adcef75d62d5495530a",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/Simple-Vault_1.0.0_darwin-universal.app.tar.gz.sig"
+  },
+  {
+   "name": "Simple-Vault_1.0.0_darwin-universal.dmg",
+   "size": 17242710,
+   "digest": "sha256:b017ec877422bd5c18b77a4614bd6c0ea0693d37a3ed94fdb6b59442d45fb67c",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/Simple-Vault_1.0.0_darwin-universal.dmg"
+  },
+  {
+   "name": "Simple-Vault_1.0.0_linux-aarch64-portable.tar.gz",
+   "size": 13356106,
+   "digest": "sha256:113d726fbd9ff75a0b6af7b00a2c8050b57c3656d89e8344daa1b4ab401b1cf6",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/Simple-Vault_1.0.0_linux-aarch64-portable.tar.gz"
+  },
+  {
+   "name": "Simple-Vault_1.0.0_linux-aarch64.AppImage",
+   "size": 86743560,
+   "digest": "sha256:b4aa9dee20a7c73ecb30570725629e55cb7b78b20bd3e7809c28bb88efe352b5",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/Simple-Vault_1.0.0_linux-aarch64.AppImage"
+  },
+  {
+   "name": "Simple-Vault_1.0.0_linux-aarch64.AppImage.sig",
+   "size": 456,
+   "digest": "sha256:420212f2c7c95bbc9be23bf208e12bd7ca015c4efafc3783821a7986ccb8cdb4",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/Simple-Vault_1.0.0_linux-aarch64.AppImage.sig"
+  },
+  {
+   "name": "Simple-Vault_1.0.0_linux-aarch64.deb",
+   "size": 10992538,
+   "digest": "sha256:821eee6513671ba724fbf29834026eaa06815cfe9154d3ae566e10deb36266ea",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/Simple-Vault_1.0.0_linux-aarch64.deb"
+  },
+  {
+   "name": "Simple-Vault_1.0.0_linux-aarch64.rpm",
+   "size": 11000537,
+   "digest": "sha256:64103511cd9cb332d10ce6d042809ec2b36c99566cb5bd63d2d39e2890bbd53f",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/Simple-Vault_1.0.0_linux-aarch64.rpm"
+  },
+  {
+   "name": "Simple-Vault_1.0.0_linux-x86_64-portable.tar.gz",
+   "size": 14249540,
+   "digest": "sha256:398201eb53322e326cd50d91f68183c615d2b4907df4170b927e7930221c6ea7",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/Simple-Vault_1.0.0_linux-x86_64-portable.tar.gz"
+  },
+  {
+   "name": "Simple-Vault_1.0.0_linux-x86_64.AppImage",
+   "size": 89205240,
+   "digest": "sha256:e8880dcb587bdd9c261a04cd625e0b23a0bdf31cc9e8ad4093ebdb7f85b4cf30",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/Simple-Vault_1.0.0_linux-x86_64.AppImage"
+  },
+  {
+   "name": "Simple-Vault_1.0.0_linux-x86_64.AppImage.sig",
+   "size": 452,
+   "digest": "sha256:aa5799e8f86a05231c28ddc1551884d7eda04173c6957df3aae716e5ed91ca8f",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/Simple-Vault_1.0.0_linux-x86_64.AppImage.sig"
+  },
+  {
+   "name": "Simple-Vault_1.0.0_linux-x86_64.deb",
+   "size": 11503486,
+   "digest": "sha256:1e66bb1f4ece4fda426bdce3e594205294bf8196a87674436269dd6a30d458e8",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/Simple-Vault_1.0.0_linux-x86_64.deb"
+  },
+  {
+   "name": "Simple-Vault_1.0.0_linux-x86_64.rpm",
+   "size": 11509276,
+   "digest": "sha256:e13ef41584b77a4bedcdb261b3410b81c58156a922dcd2298d724bbac699e546",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/Simple-Vault_1.0.0_linux-x86_64.rpm"
+  },
+  {
+   "name": "Simple-Vault_1.0.0_windows-aarch64-portable.zip",
+   "size": 9973572,
+   "digest": "sha256:bfbdad2831c5b505f93052c6905b1a99b38bd1901b898d2f33bddc0f0e021392",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/Simple-Vault_1.0.0_windows-aarch64-portable.zip"
+  },
+  {
+   "name": "Simple-Vault_1.0.0_windows-aarch64-setup.exe",
+   "size": 5834375,
+   "digest": "sha256:2f385a456747cd95ba6ce868bf6aaf91c37aa02cb89a2d10172cd592b3742158",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/Simple-Vault_1.0.0_windows-aarch64-setup.exe"
+  },
+  {
+   "name": "Simple-Vault_1.0.0_windows-aarch64-setup.exe.sig",
+   "size": 460,
+   "digest": "sha256:4ccba454d5f91595b8d636dd63a2c8a6d7d7aeb5e170ab283af327bd4ae538a4",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/Simple-Vault_1.0.0_windows-aarch64-setup.exe.sig"
+  },
+  {
+   "name": "Simple-Vault_1.0.0_windows-x86_64-portable.zip",
+   "size": 10371101,
+   "digest": "sha256:71e6b417949006a170eedb79879fb3c662493f4024ce9ae9550374543a66b981",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/Simple-Vault_1.0.0_windows-x86_64-portable.zip"
+  },
+  {
+   "name": "Simple-Vault_1.0.0_windows-x86_64-setup.exe",
+   "size": 6378310,
+   "digest": "sha256:d9a8b098006231429e29924ca53ccab89d6c9ee580f37ea9010ed8bda602f675",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/Simple-Vault_1.0.0_windows-x86_64-setup.exe"
+  },
+  {
+   "name": "Simple-Vault_1.0.0_windows-x86_64-setup.exe.sig",
+   "size": 456,
+   "digest": "sha256:2050cd74fcaf175b18bb7866196d7ed204e07e086a80465564e60d12c5527927",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/Simple-Vault_1.0.0_windows-x86_64-setup.exe.sig"
+  },
+  {
+   "name": "Simple-Vault_1.0.0_windows-x86_64.msi",
+   "size": 8572928,
+   "digest": "sha256:167530838ed1a9b864deb8a8b4954e2f6f179758813a41d6e57302d04c885563",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/Simple-Vault_1.0.0_windows-x86_64.msi"
+  },
+  {
+   "name": "Simple-Vault_1.0.0_windows-x86_64.msi.sig",
+   "size": 448,
+   "digest": "sha256:4c07cc0619bc7dd06f4f86b1e662dce9a6953e62d26e4b29010c6af8afedde63",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/Simple-Vault_1.0.0_windows-x86_64.msi.sig"
+  },
+  {
+   "name": "Simple-Vault_x86_64.flatpak",
+   "size": 7937280,
+   "digest": "sha256:74f8338674693eba8e7768c87106cb7af4edd2db084b9cbcf8229e4cf85154ba",
+   "browser_download_url": "https://github.com/fleetwoodjohnr/simple-vault/releases/download/v1.0.0/Simple-Vault_x86_64.flatpak"
+  }
+ ]
+}
